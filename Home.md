@@ -11,7 +11,8 @@ edu-/info-tainment
 but was inefficient
 as i'm effieciency freak
 tried to solve problem using computer engineering
-#2 ways
+# 2 ways
+***
 1. have a list of words with less frequency(==> less spoken ==> new words)
    find'em from subtitle and color it using string_matching
 2. have a list of know words and use nlp/string_matching/regexp to find not-know words()
