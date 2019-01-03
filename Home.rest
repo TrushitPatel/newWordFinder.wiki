@@ -1,6 +1,6 @@
 # newWordFinder
 
-What exactly this is...
+What exactly is this ...
 
 problem definition: 
 English improvement 
@@ -56,7 +56,7 @@ tried to solve problem using computer engineering
      4. tense varients
    3. remove words that are representation of numbers
     inflect engine
-     1. .one/ two/ nineteen..
+     1. one/ two/ nineteen..
         number_to_word()
      2. first/ second /nineteenth..
         ordinal(number_to_word())
@@ -65,5 +65,12 @@ tried to solve problem using computer engineering
      4. twentieth/ thirtieth..
         same
      5. 1 and 2 will take care of other numbers
-   4. 
+     6. thousand |  million | billionth | trillionth ...
+   4. remove words that are known to you
+     1. generate a list of common words(that you know/ or get words-&-frequency table from kaggle or other site) 
+   5. color new words in subtitle(.srt) file
+     1. new words = words remaining 
+     2. Apply simple string matching in .srt file for new words
+     3. color them ==> if new word found in .srt file add <font color='ffff00'> newWord </font>
+   6. And you are done
 
